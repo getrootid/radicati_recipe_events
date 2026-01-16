@@ -7,7 +7,7 @@ dependencies:
     - media.type.image
     - node.type.event
 _core:
-  default_config_hash: RMpYzFcgqBxkCjLsoR28QMl9sKCeGiq2IZBZrAWjoR8
+  default_config_hash: s78g8fUFsj1lDdZ_zu4qRDfRnXPkUr7wXU6rDvq_pdc
 id: node.event.field_featured_image
 field_name: field_featured_image
 entity_type: node

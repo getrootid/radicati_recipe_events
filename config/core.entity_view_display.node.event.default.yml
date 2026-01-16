@@ -3,16 +3,30 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.event.field_event__date
+    - field.field.node.event.field_event__tax_type
     - field.field.node.event.field_featured_image
+    - field.field.node.event.field_formatted_content
     - field.field.node.event.field_summary
+    - field.field.node.event.field_tags
     - node.type.event
   module:
     - manage_display
+_core:
+  default_config_hash: RRAW8JROr9kiEfouVl1QtHHvRvY9wUBI8aAkDXi-j7M
 id: node.event.default
 targetEntityType: node
 bundle: event
 mode: default
 content:
+  field_event__tax_type:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
   field_featured_image:
     type: entity_reference_entity_view
     label: hidden
@@ -40,6 +54,10 @@ content:
     region: content
 hidden:
   created: true
+  field_event__date: true
+  field_formatted_content: true
+  field_tags: true
+  langcode: true
   links: true
   search_api_excerpt: true
   uid: true

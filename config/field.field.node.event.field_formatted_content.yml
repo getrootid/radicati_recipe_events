@@ -7,6 +7,8 @@ dependencies:
     - node.type.event
   module:
     - text
+_core:
+  default_config_hash: gwAWlSq8GzaXgl2a3Ilsh6z84Kk0yKQWCNa751P8-d4
 id: node.event.field_formatted_content
 field_name: field_formatted_content
 entity_type: node

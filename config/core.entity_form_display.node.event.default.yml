@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.event.field_event__date
+    - field.field.node.event.field_event__tax_type
     - field.field.node.event.field_featured_image
     - field.field.node.event.field_formatted_content
     - field.field.node.event.field_summary
@@ -37,6 +38,7 @@ third_party_settings:
         - title
         - field_summary
         - field_featured_image
+        - field_event__tax_type
         - field_event__date
         - field_tags
       label: 'Title and Meta'
@@ -66,6 +68,8 @@ third_party_settings:
         formatter: closed
         description: ''
         required_fields: true
+_core:
+  default_config_hash: U0HCc88aqFy8FY67fypAi_uAP2N9r-N9-mQtdjc2zZM
 id: node.event.default
 targetEntityType: node
 bundle: event
@@ -79,13 +83,10 @@ content:
     third_party_settings: {  }
   field_event__date:
     type: smartdate_timezone
-    weight: 4
+    weight: 5
     region: content
     settings:
       modal: false
-      default_tz: ''
-      custom_tz: ''
-      allowed_timezones: {  }
       default_duration: 60
       default_duration_increments: |-
         30
@@ -97,8 +98,18 @@ content:
       hide_date: true
       allday: true
       remove_seconds: false
+      duration_overlay: true
       separator: to
+      default_tz: ''
+      custom_tz: ''
+      allowed_timezones: {  }
       add_abbreviations: ''
+    third_party_settings: {  }
+  field_event__tax_type:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_featured_image:
     type: media_library_widget
@@ -125,13 +136,20 @@ content:
     third_party_settings: {  }
   field_tags:
     type: entity_reference_autocomplete_tags
-    weight: 5
+    weight: 6
     region: content
     settings:
       match_operator: CONTAINS
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
     third_party_settings: {  }
   path:
     type: path

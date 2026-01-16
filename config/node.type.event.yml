@@ -17,10 +17,12 @@ third_party_settings:
     type_description: ''
     existing_nodes_link_text: 'View Events'
     type_weight: 0
+_core:
+  default_config_hash: Hnm-vE7C24Hp09S5hvPi46ain8hIlnhapFbhsKuloSc
 name: Event
 type: event
 description: 'An event which can be displayed in a calendar or as part of a time based listing.'
-help: ''
+help: null
 new_revision: true
 preview_mode: 1
 display_submitted: true

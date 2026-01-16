@@ -4,11 +4,17 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.event.field_event__date
+    - field.field.node.event.field_event__tax_type
     - field.field.node.event.field_featured_image
+    - field.field.node.event.field_formatted_content
     - field.field.node.event.field_summary
+    - field.field.node.event.field_tags
     - node.type.event
   module:
     - manage_display
+_core:
+  default_config_hash: xMOkZ4Qhr1GIBbm5MNy8wPrYfmAoWfkExR6TAKeEhJI
 id: node.event.teaser
 targetEntityType: node
 bundle: event
@@ -30,7 +36,12 @@ content:
     region: content
 hidden:
   created: true
+  field_event__date: true
+  field_event__tax_type: true
   field_featured_image: true
+  field_formatted_content: true
   field_summary: true
+  field_tags: true
+  langcode: true
   search_api_excerpt: true
   uid: true

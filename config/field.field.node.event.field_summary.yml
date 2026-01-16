@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.field_summary
     - node.type.event
 _core:
-  default_config_hash: LJ3848PM-RgXuchOJofT8NGIVPBhgLthVdlS0H2JIqk
+  default_config_hash: l1keuy0j88Rpqo90oLx_Wer6jbEWp5WVJIkyosiaURA
 id: node.event.field_summary
 field_name: field_summary
 entity_type: node
